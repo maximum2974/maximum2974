@@ -30,7 +30,7 @@ I'm maximum, a developer from China 🇨🇳 who enjoys making things 🛠️ an
 
 > 📦 1.4 MB Used in GitHub's Storage 
  > 
-> 🏆 348 Contributions in the Year 2026
+> 🏆 349 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -42,7 +42,7 @@ I'm maximum, a developer from China 🇨🇳 who enjoys making things 🛠️ an
 
 ```text
 🌞 Morning                923 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
-🌆 Daytime                1688 commits        █████░░░░░░░░░░░░░░░░░░░░   18.30 % 
+🌆 Daytime                1689 commits        █████░░░░░░░░░░░░░░░░░░░░   18.31 % 
 🌃 Evening                3786 commits        ██████████░░░░░░░░░░░░░░░   41.05 % 
 🌙 Night                  2826 commits        ████████░░░░░░░░░░░░░░░░░   30.64 % 
 ```
@@ -54,7 +54,7 @@ Tuesday                  828 commits         ██░░░░░░░░░�
 Wednesday                1085 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
 Thursday                 1381 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
 Friday                   1038 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
-Saturday                 2573 commits        ███████░░░░░░░░░░░░░░░░░░   27.90 % 
+Saturday                 2574 commits        ███████░░░░░░░░░░░░░░░░░░   27.91 % 
 Sunday                   1441 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
 ```
 
@@ -65,36 +65,34 @@ Sunday                   1441 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    9 hrs 55 mins       ████████████████████████░   96.29 % 
-TypeScript               22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 % 
-CSS                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+Other                    13 hrs 37 mins      █████████████████████████   99.95 % 
+CSS                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🔥 Editors: 
-Chrome                   7 hrs 17 mins       ██████████████████░░░░░░░   70.76 % 
-Edge                     1 hr 50 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
-WebStorm                 1 hr 10 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
+Chrome                   8 hrs 25 mins       ███████████████░░░░░░░░░░   61.85 % 
+Edge                     4 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   29.58 % 
+WebStorm                 1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
 
 🐱‍💻 Projects: 
-lumo-server              8 hrs 53 mins       ██████████████████████░░░   86.28 % 
-Lumo                     1 hr 9 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
-lumo-mobile              14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
-Playground               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
-maximum                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+lumo-server              12 hrs 27 mins      ███████████████████████░░   91.43 % 
+Lumo                     1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+Playground               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+maximum                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 💻 Operating System: 
-Mac                      10 hrs 18 mins      █████████████████████████   100.00 % 
+Mac                      13 hrs 37 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 10 mins (11.33%)
+⏱ AI Coding Time: 1 hr 10 mins (8.57%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
 🔤 381,612 Input Tokens, 21,096 Output Tokens
 
-💵 $15.27 Estimated AI Cost This Week
+💵 $8.39 Estimated AI Cost This Week
 
 🧠 5 AI Sessions, 28 AI Prompts
 
@@ -120,7 +118,7 @@ Go                       3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 01:39:07 UTC
+ Last Updated on 28/11/2026 23:57:43 UTC
 <!--END_SECTION:waka--> 
  
 
