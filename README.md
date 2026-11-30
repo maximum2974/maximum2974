@@ -24,13 +24,13 @@ I'm maximum, a developer from China 🇨🇳 who enjoys making things 🛠️ an
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-45%20hrs%208%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-9-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.4 MB Used in GitHub's Storage 
  > 
-> 🏆 349 Contributions in the Year 2026
+> 🏆 350 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -42,9 +42,9 @@ I'm maximum, a developer from China 🇨🇳 who enjoys making things 🛠️ an
 
 ```text
 🌞 Morning                923 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
-🌆 Daytime                1689 commits        █████░░░░░░░░░░░░░░░░░░░░   18.31 % 
-🌃 Evening                3786 commits        ██████████░░░░░░░░░░░░░░░   41.05 % 
-🌙 Night                  2826 commits        ████████░░░░░░░░░░░░░░░░░   30.64 % 
+🌆 Daytime                1690 commits        █████░░░░░░░░░░░░░░░░░░░░   18.32 % 
+🌃 Evening                3786 commits        ██████████░░░░░░░░░░░░░░░   41.04 % 
+🌙 Night                  2826 commits        ████████░░░░░░░░░░░░░░░░░   30.63 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
@@ -54,8 +54,8 @@ Tuesday                  828 commits         ██░░░░░░░░░�
 Wednesday                1085 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
 Thursday                 1381 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
 Friday                   1038 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
-Saturday                 2574 commits        ███████░░░░░░░░░░░░░░░░░░   27.91 % 
-Sunday                   1441 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+Saturday                 2574 commits        ███████░░░░░░░░░░░░░░░░░░   27.90 % 
+Sunday                   1442 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
 ```
 
 
@@ -65,28 +65,29 @@ Sunday                   1441 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    13 hrs 37 mins      █████████████████████████   99.95 % 
-CSS                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Other                    15 hrs 19 mins      █████████████████████████   99.24 % 
+CSS                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 
 🔥 Editors: 
-Chrome                   8 hrs 25 mins       ███████████████░░░░░░░░░░   61.85 % 
-Edge                     4 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   29.58 % 
-WebStorm                 1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+Chrome                   8 hrs 40 mins       ██████████████░░░░░░░░░░░   56.24 % 
+Edge                     5 hrs 35 mins       █████████░░░░░░░░░░░░░░░░   36.20 % 
+WebStorm                 1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
 
 🐱‍💻 Projects: 
-lumo-server              12 hrs 27 mins      ███████████████████████░░   91.43 % 
-Lumo                     1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+lumo-server              14 hrs 15 mins      ███████████████████████░░   92.36 % 
+Lumo                     1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
+Pake                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 Playground               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
-maximum                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+maximum                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 💻 Operating System: 
-Mac                      13 hrs 37 mins      █████████████████████████   100.00 % 
+Mac                      15 hrs 26 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 10 mins (8.57%)
+⏱ AI Coding Time: 1 hr 10 mins (7.56%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -118,7 +119,7 @@ Go                       3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 23:57:43 UTC
+ Last Updated on 30/11/2026 00:41:53 UTC
 <!--END_SECTION:waka--> 
  
 
