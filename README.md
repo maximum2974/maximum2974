@@ -20,17 +20,17 @@ I'm maximum, a developer from China 🇨🇳 who enjoys making things 🛠️ an
 ## **💣A Glimpse into My Personal Week:**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C467%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C467%20hrs%2018%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-45%20hrs%208%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.4 MB Used in GitHub's Storage 
  > 
-> 🏆 350 Contributions in the Year 2026
+> 🏆 351 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -41,16 +41,16 @@ I'm maximum, a developer from China 🇨🇳 who enjoys making things 🛠️ an
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                923 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
+🌞 Morning                923 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
 🌆 Daytime                1690 commits        █████░░░░░░░░░░░░░░░░░░░░   18.32 % 
-🌃 Evening                3786 commits        ██████████░░░░░░░░░░░░░░░   41.04 % 
+🌃 Evening                3787 commits        ██████████░░░░░░░░░░░░░░░   41.05 % 
 🌙 Night                  2826 commits        ████████░░░░░░░░░░░░░░░░░   30.63 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   877 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
-Tuesday                  828 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
+Monday                   878 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+Tuesday                  828 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.97 % 
 Wednesday                1085 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
 Thursday                 1381 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
 Friday                   1038 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
@@ -65,44 +65,44 @@ Sunday                   1442 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    15 hrs 19 mins      █████████████████████████   99.24 % 
-CSS                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
+Other                    16 hrs 4 mins       █████████████████████████   99.28 % 
+CSS                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
 
 🔥 Editors: 
-Chrome                   8 hrs 40 mins       ██████████████░░░░░░░░░░░   56.24 % 
-Edge                     5 hrs 35 mins       █████████░░░░░░░░░░░░░░░░   36.20 % 
-WebStorm                 1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
+Chrome                   9 hrs 12 mins       ██████████████░░░░░░░░░░░   56.88 % 
+Edge                     6 hrs 2 mins        █████████░░░░░░░░░░░░░░░░   37.29 % 
+WebStorm                 56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.83 % 
 
 🐱‍💻 Projects: 
-lumo-server              14 hrs 15 mins      ███████████████████████░░   92.36 % 
-Lumo                     1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
+lumo-server              15 hrs 14 mins      ████████████████████████░   94.10 % 
+Lumo                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
 Pake                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 Playground               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 maximum                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 💻 Operating System: 
-Mac                      15 hrs 26 mins      █████████████████████████   100.00 % 
+Mac                      16 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 10 mins (7.56%)
+⏱ AI Coding Time: 56 mins (5.83%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 381,612 Input Tokens, 21,096 Output Tokens
+🔤 35,605 Input Tokens, 11,194 Output Tokens
 
-💵 $8.39 Estimated AI Cost This Week
+💵 $2.08 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 28 AI Prompts
+🧠 2 AI Sessions, 18 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 38 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📝 Concise Prompter — average 45 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -119,7 +119,7 @@ Go                       3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 00:41:53 UTC
+ Last Updated on 01/12/2026 08:46:13 UTC
 <!--END_SECTION:waka--> 
  
 
